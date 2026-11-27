@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gallery</title>
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+        <nav class="navbar">
+        <a href="Home.html" class="logo"><img src="Daedabyte logo.jpg" alt="Daedabyte.logo"></a>
+        <ul class="nav-links">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Outreach.html">Outreach</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        </ul>
+        </nav>
+        <h1>Gallery</h1>
+        <p>Check out the pictures we took!</p>
+        <h2>Fall Fiesta</h2>
+        <div class="gallery-grid">
+            <img src="fallfiesta1.jpg" alt="Fall Fiesta 1" class="zoomable">
+            <img src="fallfiesta2.jpg" alt="Fall Fiesta 2" class="zoomable">
+        </div>
+        <div id="lightbox" onclick="this.style.display='none'">
+            <img id="lightbox-img" src="" alt="Zoom">
+        </div>
+        <script>
+            document.querySelectorAll('.zoomable').forEach(img => {
+                img.addEventListener('click', () => {
+                    document.getElementById('lightbox-img').src = img.src;
+                    document.getElementById('lightbox').style.display = 'flex';
+                });
+            });
+        </script>
+    </body>
+</html>
