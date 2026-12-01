@@ -63,6 +63,7 @@ h2 {
   font-size: 250px;
   width:600px;
   padding: 20px;
+  align-items: center;
 }
 
 .gallery-grid {
