@@ -62,7 +62,7 @@ p {
 }
 
 h1 {
-  width:600px;
+  width: 600px;
   padding: 20px;
   justify-content: center;
   display: flex;
@@ -71,7 +71,7 @@ h1 {
 
 h2 {
   font-size: 40px;
-  width:600px;
+  width: 600px;
   padding: 20px;
   justify-content: center;
   display: flex;
