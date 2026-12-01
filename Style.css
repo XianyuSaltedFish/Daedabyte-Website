@@ -76,6 +76,8 @@ h2 {
   justify-content: center;
   gap: 20px;
   padding: 20px;
+  width: 500px;
+  height: 250px;
 }
 
 .gallery-grid img {
