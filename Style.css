@@ -45,7 +45,6 @@ body {
   font-style: italic;
   background-color: #161616;
   color: #ffffff;
-  align-items: center;
 }
 
 .logo img {
@@ -57,6 +56,12 @@ p {
   width: 600px;
   padding: 20px;
   box-sizing: border-box;
+  align-items: center;
+}
+h2 {
+  font-size: 250px;
+  width:600px;
+  padding: 20px;
 }
 
 .gallery-grid {
