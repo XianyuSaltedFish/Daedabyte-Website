@@ -79,8 +79,8 @@ h2 {
 }
 
 .gallery-grid img {
-  width: 280px;
-  height: 200px;
+  width: 500px;
+  height: 250px;
   object-fit: cover;
   border-radius: 8px;
 }
