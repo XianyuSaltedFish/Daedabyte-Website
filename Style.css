@@ -56,25 +56,18 @@ p {
   width: 600px;
   padding: 20px;
   box-sizing: border-box;
-  justify-content: center;
-  display: flex;
-  font-size: 20px;
+  margin: center;
+  font-size: 30px;
 }
 
 h1 {
-  width: 600px;
-  padding: 20px;
-  justify-content: center;
-  display: flex;
-  font-size: 75px;
+  margin: center;
+  font-size: 80px;
 }
 
 h2 {
-  font-size: 40px;
-  width: 600px;
-  padding: 20px;
-  justify-content: center;
-  display: flex;
+  margin: center;
+  font-size: 50px;
 }
 
 .gallery-grid {
