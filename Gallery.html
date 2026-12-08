@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gallery</title>
+                <link rel="icon" href="DaedabyteLogo1.png" type="image/x-icon">
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+        <nav class="navbarup">
+        <a href="index.html" class="logo"><img src="DaedabyteLogo1.png" alt="Daedabyte.logo"></a>
+        <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">Team</a></li>
+        <li><a href="Outreach.html">Outreach</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        </ul>
+        </nav>
+        <header>
+            <h1 id="C0">Gallery</h1>
+        </header>
+        <main>
+            <section id="linkcontainer">
+                <div class="linkcontainer" style="animation: fadeIn 5s; animation-timeline: view()">
+                    <ul style="list-style-type: none;">
+                        <h2>Navigation</h2>
+                        <li><a class="link" href="#C1">Fall Fiesta Photos</a></li>
+                        <li><a class="link" href="#C2">Robot Photos</a></li>
+                        <li><a class="link" href="#C3">Mississauga Qualifier Photos</a></li>
+                        <li><a class="link" href="#C4">St. Catharines Qualifier Photos</a></li>
+                    </ul>
+                </div>
+            </section>
+            <br>
+            <section id="Topcontent">
+                <div class="Topcontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C1">Fall Fiesta Photos</h2>
+                    <div class="gallery-grid">
+                        <img src="FallFiesta1.jpg" alt="Fall Fiesta 1" class="zoomable">
+                        <img src="Fallfiesta2.jpg" alt="Fall Fiesta 2" class="zoomable">
+                        <img src="FallFiesta3.jpg" alt="Fall Fiesta 3" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <br>
+            <section id="Bodycontent">
+                <div class="Bodycontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C2">Robot Photos</h2>
+                    <div class="gallery-grid">
+                        <img src="Robot1.jpg" alt="Robot1" class="zoomable">
+                        <img src="IntakeFlap.jpg" alt="Flap" class="zoomable">
+                        <img src="Path.jpg" alt="Path" class="zoomable">
+                        <img src="robot2.jpg" alt="Robot2" class="zoomable">
+                        <img src="robot3.jpg" alt="Robot3" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <br>
+            <section id="Bodycontent">
+                <div class="Bottomcontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C3">Mississauga Qualifier Photos</h2>
+                    <div class="gallery-grid">
+                        <img src="MissQua1.jpg" alt="MissQua1" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <br>
+            <section id="Bottomcontent">
+                <div class="C4" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C4">St. Catharines Qualifier Photos</h2>
+                    <div class="gallery-grid">
+                        <img src="StC1.jpg" alt="St. Catharines 1" class="zoomable">
+                        <img src="StC2.jpg" alt="St. Catharines 2" class="zoomable">
+                        <img src="StC3.jpg" alt="St. Catharines 3" class="zoomable">
+                        <img src="StC4.jpg" alt="St. Catharines 4" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <div id="lightbox" onclick="this.style.display='none'">
+                <img id="lightbox-img" src="" alt="Zoom">
+            </div>
+            <script>
+                document.querySelectorAll('.zoomable').forEach(img => {
+                    img.addEventListener('click', () => {
+                        document.getElementById('lightbox-img').src = img.src;
+                        document.getElementById('lightbox').style.display = 'flex';
+                    });
+                });
+            </script>
+        </main>
+        <br>
+        <footer>
+            <nav class="navbarbottom">
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">Team</a></li>
+            <li><a href="Outreach.html">Outreach</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+            <p> &copy; 2026 Daedabyte. All rights reserved.</p>
+            </nav>
+        </footer>
+    </body>
+</html>

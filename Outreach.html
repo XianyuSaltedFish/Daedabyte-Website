@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Outreach</title>
+                <link rel="icon" href="DaedabyteLogo1.png" type="image/x-icon">
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+        <nav class="navbarup">
+        <a href="index.html" class="logo"><img src="DaedabyteLogo1.png" alt="Daedabyte.logo"></a>
+        <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">Team</a></li>
+        <li><a href="Outreach.html">Outreach</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        </ul>
+        </nav>
+        <header>
+            <h1 id="C0">Outreach</h1>
+        </header>
+        <main>
+            <section id="linkcontainer">
+                <div class="linkcontainer" style="animation: fadeIn 5s; animation-timeline: view()">
+                    <ul style="list-style-type: none;">
+                        <h2>Navigation</h2>
+                        <li><a class="link" href="#C1">Our Outreach</a></li>
+                        <li><a class="link" href="#C2">Henry Kelsey</a></li>
+                        <li><a class="link" href="#C3">Sir Ernest Macmillan</a></li>
+                    </ul>
+                </div>
+            </section>
+            <br>
+            <section id="Topcontent">
+                <div class="Topcontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C1">Our Outreach</h2>
+                    <p>We go to different places to do outreach for our team.</p>
+                    <p>We do sent emails to schools for outreach.</p>
+                    <p>We sent email to like Kennedy Public School once, but we didn't get the chance because our sister team BudjetTech went there before.</p>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <br>
+            <section id="Bodycontent">
+                <div class="Bodycontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C2">Henry Kelsey</h2>
+                    <p>At Henry Kelsey, we and our sister team MechCat tought children the basics of FLL(First Lego League) and lead them through the process of block coding a robot and compeleting a challenge with their bot.</p>
+                    <div class="gallery-grid">
+                        <img src="HK1.jpg" alt="Henry Kelsey 1" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <br>
+            <section id="Bottomcontent">
+                <div class="Bottomcontent" style="animation: fadeIn 5s; animation-timeline: view()"></div>
+                    <h2 id="C3">Sir Ernest Macmillan</h2>
+                    <p>At Sir Ernest Macmillan, we and our sister team MechCat tought children the basics of FLL(First Lego League) and lead them through the process of block coding a robot and compeleting a challenge with their bot. (again)</p>
+                    <div class="gallery-grid">
+                        <img src="SEM1.jpg" alt="Sir Ernest Macmillan 1" class="zoomable">
+                        <img src="SEM2.jpg" alt="Sir Ernest Macmillan 2" class="zoomable">
+                        <img src="SEM3.jpg" alt="Sir Ernest Macmillan 3" class="zoomable">
+                        <img src="SEM4.jpg" alt="Sir Ernest Macmillan 4" class="zoomable">
+                    </div>
+                    <a class="link" href="#C0">Back to Top</a>
+                </div>
+            </section>
+            <div id="lightbox" onclick="this.style.display='none'">
+                <img id="lightbox-img" src="" alt="Zoom">
+            </div>
+            <script>
+                document.querySelectorAll('.zoomable').forEach(img => {
+                    img.addEventListener('click', () => {
+                        document.getElementById('lightbox-img').src = img.src;
+                        document.getElementById('lightbox').style.display = 'flex';
+                    });
+                });
+            </script>
+        </main>
+        <br>
+        <footer>
+            <nav class="navbarbottom">
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">Team</a></li>
+            <li><a href="Outreach.html">Outreach</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+            <p> &copy; 2026 Daedabyte. All rights reserved.</p>
+            </nav>
+        </footer>
+    </body>
+</html>
